@@ -1,4 +1,4 @@
-# General goals
+## General goals
 
 Each module should be rigid and self-supporting without the addition of the baseplate
 Module interfaces should be identical between modules
