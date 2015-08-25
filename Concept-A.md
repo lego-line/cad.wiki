@@ -1,3 +1,5 @@
+# Chain with pin holes
+
 Pros:
 * Fewer motors needed for transfer module (3 vs 5)
 * Fewer motors needed for feeder module (2 vs 3)
