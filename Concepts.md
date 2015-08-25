@@ -1,6 +1,3 @@
-
-# Initial concepts
-
 ## Option A - chain with pin holes
 
 Special parts needed:
