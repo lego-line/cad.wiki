@@ -1,3 +1,5 @@
+# Chain with holes for plate undersides
+
 ## B1 - with attached plates, continuous belt
 
 It was discovered early on that attaching plates to the belt was not a viable option, as they did not attach well, and could easily becomer partially dislodged
