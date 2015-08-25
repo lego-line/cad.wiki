@@ -1,4 +1,4 @@
-## Option A - chain with pin holes
+## [[Concept A]] - chain with pin holes
 
 Special parts needed:
 
@@ -10,7 +10,7 @@ These are the new-style links, and require special sprockets. These probably fav
 
 There's an article [here](http://www.technicbricks.com/2013/01/rubber-grips.html) about getting rubber grips for these, although I'm not sure if that's desirable
 
-## Option B - chain with holes for plate undersides
+## [[Concept B]] - chain with holes for plate undersides
 
 Special parts needed:
 
@@ -24,7 +24,7 @@ If we decide to attach things to these, we can do so like this (but with chain l
 
 I think the tiles might attach directly to the link. Not sure if tiles (smooth plates) are desirable under the pallets though - low friction, risk of detachment
 
-## Option C - Wheels
+## [[Concept C]] - Wheels
 
 Special parts needed:
 
@@ -34,7 +34,7 @@ Special parts needed:
 
 We'd probably want quite a lot of these gears for this, with the aim of powering half the wheels from one side, and the other half from the other (the alternative, of using 8-tooth gears, will result in even worse backlash). This might need quite a lot of space around the wheels though, making right angle joins hard
 
-## Option D - Rubber treads
+## [[Concept D]] - Rubber treads
 
 Special parts needed: None
 
