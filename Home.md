@@ -7,3 +7,5 @@
 * If possible, connecting together modules should not require rewiring
 
 For the various designs considered, see the [[concepts]] page.
+
+For some development videos, see [this youtube playlist](https://www.youtube.com/playlist?list=PLiCcPyzT1VvSnjKXePIHsvr68vXeqm9mX)
